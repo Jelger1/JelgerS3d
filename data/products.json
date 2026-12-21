@@ -382,6 +382,62 @@
 		"related": ["mijnschacht-nulland", "schachtgebouw-oranje-nassau-1", "mijnwerkerslamp"]
 	},
 	{
+		"id": "abdij-rolduc-3d-plattegrond",
+		"name": "Abdij Rolduc 3D-plattegrond",
+		"type": "beeld",
+		"collection": "limburg",
+		"material": "Bioplastic op plantaardige basis",
+		"sale": "cart",
+		"badge": "Nieuw",
+		"tagline": "Heel Rolduc in reliëf, in een zwarte lijst. Aan de muur of op het pootje, met jouw tekst als je wilt.",
+		"description": [
+			"In 1104 verliet de jonge geestelijke Ailbertus van Antoing met zijn broers het klooster in Doornik. In het dal van de Worm begonnen ze aan een nieuwe abdij: Kloosterrade, het latere Rolduc. In 1108 was de crypte onder de abdijkerk al klaar. Die is nog altijd beroemd om haar twaalfde-eeuwse gebeeldhouwde kapitelen, en er staat de sarcofaag van de stichter.",
+			"De romaanse abdijkerk met haar klaverbladvormige koor werd tussen 1853 en 1902 ingrijpend gerestaureerd onder leiding van de Roermondse architect Pierre Cuypers. Sinds 1967 is de kerk een rijksmonument. De naam Rolduc stamt uit de Franse tijd: 's-Hertogenrade werd toen Rode-le-Duc, en dat werd al snel Rolduc.",
+			"Rolduc ligt aan de rand van Kerkrade, vlak bij de Duitse grens, en is nog altijd een levende plek. Sinds 1974 is hier het grootseminarie van het bisdom Roermond gevestigd, en een deel van de gebouwen is hotel en congrescentrum. Tot 2011 zat in de bijgebouwen het College Rolduc, waar generaties leerlingen naar school gingen.",
+			"Deze 3D-plattegrond laat de hele abdij van bovenaf zien, op schaal 1:1400 en nagebouwd op de echte maten: de abdijkerk met haar toren, de vleugels rond de binnenhoven, en de tuinen met hun perken en paden. Alles is wit, zodat het reliëf en de schaduwen het verhaal vertellen. De plattegrond zit verzonken in een wit vlak met daaronder ABDIJ ROLDUC en KERKRADE in zwarte letters, in een zwarte lijst van 23 × 24 cm.",
+			"Ophangen of neerzetten, dat kies je zelf. Achterop zit een ophanggat voor een spijker of schroef. Wil je hem op een kast of vensterbank zetten? Dan haak je achterop het pootje vast, en staat hij licht achterover.",
+			"Wil je er iets persoonlijks van maken? Kies dan 'Met eigen tekst'. Op de tweede regel komt jouw tekst in plaats van KERKRADE, bijvoorbeeld een naam, een datum of het jaar waarin je hier op school zat. Dat kan tot 30 tekens, en ik stem de tekst met je af voordat ik ga printen. De beelden hierboven zijn 3D-weergaven van het ontwerp; zodra de eerste print van het bed komt, zet ik er echte foto's bij."
+		],
+		"highlights": [
+			"De hele abdij in reliëf, nagebouwd op de echte maten (schaal 1:1400)",
+			"Zwarte lijst van 23 × 24 cm met ABDIJ ROLDUC en KERKRADE",
+			"Ophangen of neerzetten: ophanggat en een uitneembaar pootje",
+			"Met jouw eigen tekst op de tweede regel voor €44,95"
+		],
+		"specs": [
+			{ "label": "Afmetingen", "value": "23 × 24 cm, 4,2 cm diep" },
+			{ "label": "Plattegrond", "value": "17,5 × 16 cm, schaal 1:1400" },
+			{ "label": "Kleuren", "value": "Zwarte lijst, wit vlak en witte plattegrond, zwarte letters" },
+			{ "label": "Tekst", "value": "ABDIJ ROLDUC / KERKRADE, of jouw tekst op de tweede regel (max. 30 tekens)" },
+			{ "label": "Ophangen", "value": "Ophanggat achterop, voor een spijker of schroef" },
+			{ "label": "Neerzetten", "value": "Uitneembaar pootje; hij staat licht achterover" },
+			{ "label": "Gewicht", "value": "Ongeveer 325 gram" },
+			{ "label": "Ontwerp", "value": "Eigen 3D-model van Abdij Rolduc, geprint in Limburg" }
+		],
+		"wish": {
+			"label": "Jouw eigen tekst (alleen bij 'Met eigen tekst')",
+			"placeholder": "Bijv. FAMILIE JANSSEN 1987",
+			"hint": "Komt op de tweede regel in plaats van KERKRADE, in hoofdletters, max. 30 tekens. Kies je 'Standaard', laat dit dan leeg."
+		},
+		"variants": [
+			{ "id": "standaard", "label": "Standaard", "price": 34.95 },
+			{ "id": "eigen-tekst", "label": "Met eigen tekst", "price": 44.95 }
+		],
+		"images": [
+			{ "file": "abdij-rolduc-ingelijst-3d-01-staand.jpg", "subject": [13.3, 24.7, 75.2, 73.9], "alt": "3D-weergave van de ingelijste 3D-plattegrond van Abdij Rolduc, staand op zijn pootje op een dressoir, met een zwarte lijst en de naam Abdij Rolduc, Kerkrade" },
+			{ "file": "abdij-rolduc-ingelijst-3d-02-aan-de-muur.jpg", "subject": [33.1, 20.1, 68.6, 49.9], "alt": "De ingelijste plattegrond van Abdij Rolduc aan de muur boven een dressoir, in het zonlicht" },
+			{ "file": "abdij-rolduc-ingelijst-3d-03-detail.jpg", "subject": [0, 0, 100, 100], "fill": 1, "alt": "Close-up van het reliëf: de gebouwen en binnenhoven van Rolduc steken uit het witte vlak en werpen schaduw" },
+			{ "file": "abdij-rolduc-ingelijst-3d-04-zijkant.jpg", "subject": [31.2, 23.6, 73.9, 82.5], "alt": "De ingelijste plattegrond schuin van opzij: de torens steken bijna 3 cm voor de lijst uit" },
+			{ "file": "abdij-rolduc-ingelijst-3d-05-boekenkast.jpg", "subject": [30.7, 32.5, 69.4, 63.3], "alt": "De ingelijste plattegrond van Abdij Rolduc op zijn pootje in een boekenkast" },
+			{ "file": "abdij-rolduc-ingelijst-3d-06-groene-muur.jpg", "subject": [33.1, 20.1, 68.6, 49.9], "alt": "De ingelijste plattegrond van Abdij Rolduc aan een groene muur, in het zonlicht" }
+		],
+		"seo": {
+			"title": "Abdij Rolduc Kerkrade – 3D-plattegrond in lijst",
+			"description": "3D-geprinte plattegrond van Abdij Rolduc in Kerkrade, in een zwarte lijst van 23 × 24 cm. Ophangen of neerzetten. €34,95, met eigen tekst €44,95."
+		},
+		"related": ["raadhuis-kerkrade", "mijnschacht-nulland", "schachtgebouw-oranje-nassau-1"]
+	},
+	{
 		"id": "dr-joep",
 		"name": "D'r Joep",
 		"type": "beeld",
